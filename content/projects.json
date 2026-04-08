@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "service-workbench-mvp",
+    "title": "服务商工作台 MVP",
+    "tag": "产品原型",
+    "date": "2026-03-27",
+    "summary": "围绕拓商、销售、交付、续费和平台管理做出了一套可演示的服务商后台工作台。",
+    "detailPage": "./service-workbench-mvp.html",
+    "finalDeliverableLabel": "最终交付",
+    "finalDeliverableTitle": "服务商工作台网站",
+    "finalDeliverableSummary": "这个项目最终对外看的应该是网站本身。",
+    "finalDeliverableUrl": "https://service-workbench.streamlit.app",
+    "accentClass": "accent-green",
+    "public": true
+  },
+  {
+    "slug": "developer-community-research",
+    "title": "开发者社区调研",
+    "tag": "研究报告",
+    "date": "2026-03-27",
+    "summary": "围绕开发者社区做出成体系调研，最终交付以飞书文档为主。",
+    "detailPage": "./developer-community-research.html",
+    "finalDeliverableLabel": "最终交付",
+    "finalDeliverableTitle": "开发者社区调研飞书文档",
+    "finalDeliverableSummary": "这个项目最终对外看的应该是飞书文档本身。",
+    "finalDeliverableUrl": "https://hcn9lz26y377.feishu.cn/docx/V6NOdcxKMoguZNxb2QPcCeyqnuw",
+    "accentClass": "accent-orange",
+    "public": true
+  },
+  {
+    "slug": "personal-tools-lab",
+    "title": "运动计划台与个人工具实验",
+    "tag": "个人工具",
+    "date": "2026-03-26",
+    "summary": "把运动记录从表格迁移成可长期使用的网页工具，隐私内容不对外展示。",
+    "detailPage": "./personal-tools-lab.html",
+    "finalDeliverableLabel": "最终交付",
+    "finalDeliverableTitle": "运动计划台 Demo",
+    "finalDeliverableSummary": "直接打开可运行的前端工具。",
+    "finalDeliverableUrl": "./public-files/workout-tool/index.html",
+    "accentClass": "accent-blue",
+    "public": true
+  },
+  {
+    "slug": "ai-ecosystem-map",
+    "title": "AI 生态图谱",
+    "tag": "视觉化研究",
+    "date": "2026-03-23",
+    "summary": "把 AI 工具生态、热点方向和认知框架整理成图谱材料，适合汇报和讨论。",
+    "detailPage": "./ai-ecosystem-map.html",
+    "finalDeliverableLabel": "最终交付",
+    "finalDeliverableTitle": "AI 生态图谱 PDF",
+    "finalDeliverableSummary": "这个项目最终交付就是 PDF。",
+    "finalDeliverableUrl": "./public-files/ai-ecosystem/report.pdf",
+    "accentClass": "accent-orange",
+    "public": true
+  }
+]

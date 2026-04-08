@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>阿肯的 AI 学习之路</title>
+    <meta
+      name="description"
+      content="记录阿肯每天在 AI 学习、产品原型、自动化工具和项目实践上的进步，也方便随时分享给朋友和同事。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="topbar">
+        <p class="topbar-mark">AKEN / AI BUILDER / WRITER IN PROGRESS</p>
+        <div class="topbar-nav">
+          <a class="topbar-link" href="#featured-work">作品</a>
+          <a class="topbar-link" href="#timeline">更新</a>
+          <a class="topbar-link" href="#contact">合作与联系</a>
+        </div>
+      </div>
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AKEN AI JOURNEY</p>
+          <h1>
+            <span>阿肯的</span>
+            <span>AI 学习之路</span>
+          </h1>
+          <p class="hero-text">
+            我在把 AI 学习、产品原型、自动化工具和研究输出，持续做成可演示、可分享、可复用的真实作品。
+          </p>
+          <p class="hero-subtext">
+            这里不是静态简历，而是持续更新的作品入口。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#featured-work">看代表作品</a>
+            <a class="ghost-link" href="#timeline">看最近更新</a>
+          </div>
+          <div class="hero-proof">
+            <div>
+              <span>输出方式</span>
+              <strong>边学边做</strong>
+            </div>
+            <div>
+              <span>目标</span>
+              <strong>把过程变成作品</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-card-label">当前主线</div>
+          <div class="hero-card-value" id="latestFocus">持续推进中</div>
+          <p class="hero-card-note" id="latestSummary">把学习变成作品，把作品变成可分享的成果。</p>
+          <div class="hero-card-divider"></div>
+          <div class="hero-mini-grid">
+            <div>
+              <span>累计记录</span>
+              <strong id="totalEntries">0</strong>
+            </div>
+            <div>
+              <span>项目记录</span>
+              <strong id="projectCount">0</strong>
+            </div>
+            <div>
+              <span>最近更新</span>
+              <strong id="latestDate">2026-03-27</strong>
+            </div>
+          </div>
+          <a class="hero-card-link" href="#today-form">继续写今天的进步</a>
+        </aside>
+      </header>
+
+      <main>
+        <section class="panel signal-panel">
+          <div class="section-head compact">
+            <div>
+              <p class="section-kicker">我怎么做事</p>
+              <h2>先做出成果，再把成果讲清楚</h2>
+            </div>
+          </div>
+          <div class="signal-grid">
+            <article>
+              <h3>快速原型</h3>
+              <p>从问题出发，优先做出可运行的页面、工具和流程。</p>
+            </article>
+            <article>
+              <h3>输出沉淀</h3>
+              <p>把原型、调研和图谱整理成适合分享的正式交付物。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel featured-panel" id="featured-work">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">代表作品</p>
+              <h2>先看做出来了什么</h2>
+              <p class="section-note">成熟的科技作者主页，首页通常先展示代表成果，而不是只讲经历。</p>
+            </div>
+          </div>
+          <div class="featured-grid" id="featuredWorkList"></div>
+        </section>
+
+        <section class="panel focus-panel">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">长期主线</p>
+              <h2>我持续在做的三件事</h2>
+            </div>
+          </div>
+          <div class="focus-grid">
+            <article>
+              <span class="focus-index">01</span>
+              <h3>AI 产品原型</h3>
+              <p>把复杂业务拆成可演示的网站和工作台。</p>
+            </article>
+            <article>
+              <span class="focus-index">02</span>
+              <h3>研究与图谱</h3>
+              <p>把调研和认知框架整理成文档、图谱和正式汇报物。</p>
+            </article>
+            <article>
+              <span class="focus-index">03</span>
+              <h3>个人工具</h3>
+              <p>把自己长期会用的记录工具从表格迁移到网页。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel project-board">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">作品入口</p>
+              <h2>最终会交付什么</h2>
+            </div>
+          </div>
+          <div class="project-grid" id="projectGrid"></div>
+        </section>
+
+        <section class="panel timeline-panel" id="timeline">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">最近更新</p>
+              <h2>最近在推进什么</h2>
+            </div>
+            <button class="ghost-button" id="copySummaryButton" type="button">复制分享简介</button>
+          </div>
+          <div id="timelineList" class="timeline-list"></div>
+        </section>
+
+        <section class="panel today-panel" id="today-form">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">今日记录</p>
+              <h2>生成、修改，然后同步今天的内容</h2>
+              <p class="section-note">先生成一版今日草稿到表单里，你可以改完再决定是否真正同步到网站。</p>
+            </div>
+            <button class="primary-button" id="draftTodayButton" type="button">生成今日草稿</button>
+          </div>
+
+          <form id="entryForm" class="entry-form">
+            <label>
+              日期
+              <input id="entryDate" name="entryDate" type="date" required />
+            </label>
+            <label>
+              今日主题
+              <input id="entryTitle" name="entryTitle" type="text" maxlength="40" placeholder="例如：学会做第一个 AI 网页" required />
+            </label>
+            <label class="wide">
+              今日进步
+              <textarea
+                id="entrySummary"
+                name="entrySummary"
+                rows="4"
+                maxlength="220"
+                placeholder="今天具体做成了什么，尽量写成一句能发给别人的话。"
+                required
+              ></textarea>
+            </label>
+            <label>
+              分类
+              <select id="entryTag" name="entryTag">
+                <option value="学习">学习</option>
+                <option value="项目">项目</option>
+                <option value="工具">工具</option>
+                <option value="分享">分享</option>
+              </select>
+            </label>
+            <label>
+              信心值
+              <input id="entryLevel" name="entryLevel" type="range" min="1" max="5" value="4" />
+            </label>
+            <div class="wide form-actions">
+              <button class="primary-button" id="publishTodayButton" type="submit">确认同步到网站</button>
+              <button class="ghost-button" id="discardDraftButton" type="button">放弃这版草稿</button>
+              <button class="ghost-button" id="resetButton" type="button">恢复默认记录</button>
+              <span id="formStatus" class="form-status" aria-live="polite">先生成一版草稿，改完再同步</span>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel contact-panel" id="contact">
+          <div class="section-head compact">
+            <div>
+              <p class="section-kicker">联系与后续</p>
+              <h2>如果你对这些方向感兴趣，可以从这里继续了解我</h2>
+            </div>
+          </div>
+          <div class="contact-layout">
+            <p>
+              这些入口只保留最终交付物，避免把中间稿和辅助材料堆在首页。
+            </p>
+            <div class="contact-actions">
+              <a class="primary-link" href="#featured-work">查看代表作品</a>
+              <a class="ghost-link" href="#today-form">新增一条今天的记录</a>
+            </div>
+          </div>
+          <div class="resource-grid" id="resourceGrid"></div>
+        </section>
+      </main>
+    </div>
+
+    <script id="initialProjectsData" type="application/json">
+      [
+        {
+          "slug": "service-workbench-mvp",
+          "title": "服务商工作台 MVP",
+          "tag": "产品原型",
+          "date": "2026-03-27",
+          "summary": "围绕拓商、销售、交付、续费和平台管理做出了一套可演示的服务商后台工作台。",
+          "detailPage": "./service-workbench-mvp.html",
+          "finalDeliverableLabel": "最终交付",
+          "finalDeliverableTitle": "服务商工作台网站",
+          "finalDeliverableSummary": "这个项目最终对外看的应该是网站本身。",
+          "finalDeliverableUrl": "https://service-workbench.streamlit.app",
+          "accentClass": "accent-green",
+          "public": true
+        },
+        {
+          "slug": "developer-community-research",
+          "title": "开发者社区调研",
+          "tag": "研究报告",
+          "date": "2026-03-27",
+          "summary": "围绕开发者社区做出成体系调研，最终交付以飞书文档为主。",
+          "detailPage": "./developer-community-research.html",
+          "finalDeliverableLabel": "最终交付",
+          "finalDeliverableTitle": "开发者社区调研飞书文档",
+          "finalDeliverableSummary": "这个项目最终对外看的应该是飞书文档本身。",
+          "finalDeliverableUrl": "https://hcn9lz26y377.feishu.cn/docx/V6NOdcxKMoguZNxb2QPcCeyqnuw",
+          "accentClass": "accent-orange",
+          "public": true
+        },
+        {
+          "slug": "personal-tools-lab",
+          "title": "运动计划台与个人工具实验",
+          "tag": "个人工具",
+          "date": "2026-03-26",
+          "summary": "把运动记录从表格迁移成可长期使用的网页工具，隐私内容不对外展示。",
+          "detailPage": "./personal-tools-lab.html",
+          "finalDeliverableLabel": "最终交付",
+          "finalDeliverableTitle": "运动计划台 Demo",
+          "finalDeliverableSummary": "直接打开可运行的前端工具。",
+          "finalDeliverableUrl": "./public-files/workout-tool/index.html",
+          "accentClass": "accent-blue",
+          "public": true
+        },
+        {
+          "slug": "ai-ecosystem-map",
+          "title": "AI 生态图谱",
+          "tag": "视觉化研究",
+          "date": "2026-03-23",
+          "summary": "把 AI 工具生态、热点方向和认知框架整理成图谱材料，适合汇报和讨论。",
+          "detailPage": "./ai-ecosystem-map.html",
+          "finalDeliverableLabel": "最终交付",
+          "finalDeliverableTitle": "AI 生态图谱 PDF",
+          "finalDeliverableSummary": "这个项目最终交付就是 PDF。",
+          "finalDeliverableUrl": "./public-files/ai-ecosystem/report.pdf",
+          "accentClass": "accent-orange",
+          "public": true
+        }
+      ]
+    </script>
+    <script id="initialEntriesData" type="application/json">
+      [
+        {
+          "date": "2026-03-27",
+          "title": "整理并上线今天的作品更新",
+          "summary": "把 服务商工作台 MVP、开发者社区调研 等项目的公开交付物和作品信息整理进个人站点，首页展示与最终入口一起完成更新。",
+          "tag": "项目",
+          "level": 4
+        },
+        {
+          "date": "2026-03-27",
+          "title": "搭建个人作品站的内容系统与更新流程",
+          "summary": "把项目最终交付物、本地内容源、每日总结草稿和项目收尾提醒机制整理成一套可持续更新的个人作品站工作流。",
+          "tag": "项目",
+          "level": 5
+        },
+        {
+          "date": "2026-03-27",
+          "title": "把网站改成读取本地内容源",
+          "summary": "把首页、详情页和最终交付物入口改成统一读取本地内容源，后续更新网站不需要再重复改多个页面。",
+          "tag": "项目",
+          "level": 5
+        },
+        {
+          "date": "2026-03-27",
+          "title": "把学习成果做成可分享的网站",
+          "summary": "开始搭建“阿肯的 AI 学习之路”网页，把学习、项目和最终交付物集中展示出来。",
+          "tag": "分享",
+          "level": 4
+        },
+        {
+          "date": "2026-03-27",
+          "title": "完成开发者社区调研最终文档整理",
+          "summary": "把开发者社区调研收束到最终飞书文档交付形态，不再把中间 PPT 当成主要成果。",
+          "tag": "项目",
+          "level": 5
+        },
+        {
+          "date": "2026-03-27",
+          "title": "做出服务商工作台网站",
+          "summary": "围绕拓商、销售、交付、续费和平台管理做出了一套可演示的网站工作台。",
+          "tag": "项目",
+          "level": 5
+        },
+        {
+          "date": "2026-03-26",
+          "title": "公开运动计划台，收起隐私工具",
+          "summary": "把适合公开展示的运动计划台保留在作品站里，涉及个人隐私的数据面板不对外展示。",
+          "tag": "工具",
+          "level": 4
+        },
+        {
+          "date": "2026-03-23",
+          "title": "整理 AI 生态图谱",
+          "summary": "输出了适合汇报的 AI 生态图谱 PDF，把认知框架转成正式视觉成果。",
+          "tag": "学习",
+          "level": 3
+        }
+      ]
+    </script>
+    <script src="./app.js?v=20260330-1"></script>
+  </body>
+</html>
